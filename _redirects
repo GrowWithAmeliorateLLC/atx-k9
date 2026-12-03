@@ -37,7 +37,7 @@
 # Location landing pages (old -tx slugs -> nearest new location page)
 # East / home base (Elgin)
 /dog-training-elgin-tx/*               /dog-training-elgin/           301!
-/dog-training-manor-tx/*               /dog-training-elgin/           301!
+/dog-training-manor-tx/*               /dog-training-manor/           301!
 /dog-training-smithville-tx/*          /dog-training-elgin/           301!
 /dog-training-bastrop-tx/*             /dog-training-elgin/           301!
 /dog-training-taylor-tx/*              /dog-training-elgin/           301!
